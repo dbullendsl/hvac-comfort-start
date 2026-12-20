@@ -161,6 +161,10 @@ Confirm:
 - HCS never changes the thermostat's HVAC operating mode
 - Auto, Cool, or Off prevent HCS from starting heating
 
+### Maintenance correction verification
+
+If an optional resume preset is configured, Resume/Verify should still clear `preheat_active` when the preset service reports a recoverable error. Verify this in a test environment (not on production HVAC equipment). Leave the preset blank if the thermostat does not support presets. Existing installations must replace the Resume/Verify blueprint with the corrected version and reload automations as appropriate.
+
 ## Learning and Clamps
 
 If a cycle is constrained by min lead, max lead, active-hours boundaries, or the unoccupied lead cap, RC1 Final will not learn `k` or `offset_min` from that cycle.

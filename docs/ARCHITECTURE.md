@@ -161,7 +161,7 @@ At comfort time:
 - arrival evaluation is finalized when appropriate
 - the selected `preheat_active` helper is cleared at the end of finalization
 
-Resume/Verify never changes the thermostat's HVAC operating mode. Optional preset restoration remains separate from HVAC mode. The tolerance is °F-equivalent and converted automatically for Celsius indoor sensors.
+Resume/Verify never changes the thermostat's HVAC operating mode. Optional preset restoration remains separate from HVAC mode. As of the November 12 maintenance correction, a recoverable error from the optional `climate.set_preset_mode` action does not prevent the following `preheat_active` cleanup. This protection is specific to that action; earlier failures can still interrupt finalization. The tolerance is °F-equivalent and converted automatically for Celsius indoor sensors.
 
 ## Stability Principles
 
@@ -177,4 +177,4 @@ RC1 Final preserves the RC1-004 model philosophy:
 
 RC1 Final has passed accelerated sandbox regression testing across normal operation, planning edge cases, temperature-unit handling, manual overrides, and restart scenarios, followed by production validation of the Heat-only control path.
 
-This document describes the frozen behavior of the RC1 Pyscript/blueprint release.
+This document describes the frozen RC1 Pyscript/blueprint behavior with the November 12 maintenance correction. The correction was reviewed against the October baseline during release closeout; a fresh live sandbox regression was unavailable.

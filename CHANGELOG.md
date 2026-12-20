@@ -2,6 +2,14 @@
 
 ## HVAC Comfort Start — Release Candidate 1 (RC1)
 
+### RC1 Final — October 19, 2026 baseline; November 12 maintenance correction
+
+- RC1 Final freezes the RC1-005 Pyscript/blueprint behavior, including Heat-only control and comfort-time cycle finalization.
+- November 12 (`720a3c0`): Resume/Verify now continues to clear `preheat_active` if the optional thermostat preset service reports a recoverable error (observed with Daikin). This does not change planning, arrival detection, or learning.
+- December 20 release closeout: documentation and release packaging only; no further runtime logic changes. The November change was reviewed against the October baseline; a fresh live sandbox regression could not be completed because the sandbox connection was unavailable.
+
+---
+
 ### RC1-005 — Planning, Portability, and Safety Refinement
 
 - Added full **Fahrenheit / Celsius temperature support** 

@@ -192,7 +192,7 @@ The learned model persists across restarts, and cycles affected by scheduling cl
 
 Current release: **RC1 Final**
 
-RC1 Final is the frozen behavioral baseline for the current Pyscript/blueprint implementation. Future development can build on this baseline without changing the RC1 behavior.
+RC1 Final is the frozen behavioral baseline for the current Pyscript/blueprint implementation, including the November 12 corrective fix that allows cycle cleanup to continue after a recoverable optional preset API error. See [CHANGELOG.md](CHANGELOG.md) for the release history and verification status. The RC1 Pyscript/blueprint implementation is in maintenance-only status; future features are outside this release.
 
 ## Notes
 
